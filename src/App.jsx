@@ -6,6 +6,7 @@ import {createBrowserRouter, RouterProvider}   from "react-router-dom"
 import './App.css'
 import {Applayout} from "./Components/UI/Applayout"
 import ErrorPage from "./pages/Errorpage";
+import Countrycard from "./Components/UI/Countrycard";
 
 const router = createBrowserRouter([
   {

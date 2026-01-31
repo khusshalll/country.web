@@ -1,14 +1,18 @@
 import About from "./About";
+import SplashCursor from '../Components/SplashCursor'
+
 
 
 function Home (){
     return (
             <>
+            <SplashCursor />
+           
         <main className="hero-section main flex">
             <div className="container grid grid-two-cols "></div>
             <div className="hero-content">
-                <h1 className="heading-xl">heading lorem</h1>
-                <p className="paragraph">paragaph Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam repellat id cumque, aut excepturi voluptates enim. Tempora pariatur fugiat nesciunt officia sint quo fugit. Aliquam sapiente sed tempora ut doloribus!</p>
+                <h1 className="heading-xl">Find Any Country in Seconds</h1>
+                <p className="paragraph"> Ready to learn something new? Use our search to explore fascinating world facts and interactive map locations. Discover everything from a country's official languages to its unique environmental and cultural heritage.</p>
                 <button>read-more</button>
             </div>
             <div className="hero-image">

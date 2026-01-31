@@ -1,7 +1,9 @@
 import CountryFacts from "../api/Countrydata.json";
-
+import SplashCursor from '../Components/SplashCursor'
 function About() {
   return (
+    
+
      <section className="section-about container">
       <h2 className="container-title">
         Here are the Interesting Facts
@@ -35,6 +37,7 @@ function About() {
           );
         })}
       </div>
+      <SplashCursor/>
     </section>
   );
 }
